@@ -1,0 +1,2 @@
+# MY-STRESS-PROFILE-Mental-Stress-Prediction-Using-Machine-Learning
+My Stress Profile is a machine learning project that predicts student stress levels using lifestyle and academic parameters such as study hours, sleep, physical activity, social activities, extracurricular activities, and GPA. The project uses a Support Vector Machine algorithm to analyze student lifestyle patterns and classify stress levels.
